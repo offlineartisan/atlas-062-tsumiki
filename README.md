@@ -1,10 +1,16 @@
 # atlas-062-tsumiki
 
-Microtonal virtual-analog / FM synthesizer (C# NativeAOT)
+**Split tuning** · Play custom divisions and Scala tunings.
+
+![Atlas 062 Split tuning CLAP editor with Division, Degree, FM and Pulse controls](docs/screenshot.png)
+
+[More in MIDI and tuning](https://github.com/offlineartisan/gedk-atlas#midi-and-tuning) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [mino-ri/Tsumiki](https://github.com/mino-ri/Tsumiki) (MIT) as a real-time stereo CLAP plugin (Instrument / Synth) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Microtonal virtual-analog / FM synthesizer (C# NativeAOT)
 
 ## Download (Linux & macOS CLAP)
 
