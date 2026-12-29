@@ -2,13 +2,13 @@
 
 **Split tuning** · Play custom divisions and Scala tunings.
 
-![Atlas 062 Split tuning CLAP editor with Division, Degree, FM and Pulse controls](docs/screenshot.png)
+![Atlas 062 Split tuning Nixie Lab CLAP editor with Division, Degree, FM and Pulse controls](docs/screenshot.png)
 
 [More in MIDI and tuning](https://github.com/offlineartisan/gedk-atlas#midi-and-tuning) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
-Built from [mino-ri/Tsumiki](https://github.com/mino-ri/Tsumiki) (MIT) as a real-time stereo CLAP plugin (Instrument / Synth) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+Built from [mino-ri/Tsumiki](https://github.com/mino-ri/Tsumiki) (MIT) as a real-time stereo CLAP plugin (Instrument / Synth) with an embedded software-rendered Nixie Lab UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
 
 Upstream project description — Microtonal virtual-analog / FM synthesizer (C# NativeAOT)
 
@@ -19,16 +19,20 @@ Prebuilt CLAP binaries are published on the [Releases](https://github.com/offlin
 - **Linux (`x86_64`)**: `atlas-062-tsumiki-linux-x86_64.clap.tar.gz` — extract `atlas-062-tsumiki.clap` to `~/.clap/`
 - **macOS (`arm64`)**: `atlas-062-tsumiki-macos-arm64.clap.tar.gz` — extract `atlas-062-tsumiki.clap` bundle to `~/Library/Audio/Plug-Ins/CLAP/`
 
+## Editor
+
+The **Nixie Lab** panel uses GEDK’s native controls. Drag vertically to adjust a macro, hold Shift for finer changes, scroll to step, or right-click to restore its default.
+
 ## Build from Source
 
-Requires Rust (edition 2024) and [GEDK](https://github.com/offlineartisan/gedk):
+Use Rust 1.95+ and the [Atlas build kit](https://github.com/offlineartisan/gedk-atlas/tree/6544bfecb5038a3be0ee7e4e5ea670ba800785c5/build-kit) for the matching GEDK controls, DSP and fonts. From this checkout, run
 
 ```bash
-ATLAS_DEVICE_ID=62 cargo build --release --no-default-features --features clap
+git clone --depth 1 https://github.com/offlineartisan/gedk-atlas.git ../gedk-atlas
+bash ../gedk-atlas/build-kit/build.sh .
 ```
 
-On Linux, copy `target/release/libatlas_062_tsumiki.so` to `atlas-062-tsumiki.clap`.
-On macOS, package `target/release/libatlas_062_tsumiki.dylib` into `atlas-062-tsumiki.clap/Contents/MacOS/atlas-062-tsumiki`.
+The native CLAP file or Apple Silicon bundle is written to `dist/`. Mac builds are ad hoc signed.
 
 ## Built With
 
