@@ -1,6 +1,6 @@
 [package]
 name = "atlas-062-tsumiki"
-version = "0.5.0"
+version = "0.5.1"
 edition = "2024"
 license = "MIT"
 description = "Microtonal virtual-analog / FM synthesizer (C# NativeAOT)"
